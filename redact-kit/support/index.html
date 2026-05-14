@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redact Kit Support</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f6f8fa;
+            --panel: #ffffff;
+            --text: #24292f;
+            --muted: #57606a;
+            --border: #d0d7de;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        main {
+            width: min(840px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 48px 0;
+        }
+
+        article {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 40px;
+            box-shadow: 0 3px 6px rgba(140, 149, 159, 0.15);
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: clamp(28px, 5vw, 40px);
+            line-height: 1.1;
+        }
+
+        h2 {
+            margin: 28px 0 8px;
+            font-size: 20px;
+        }
+
+        p,
+        li {
+            color: var(--muted);
+        }
+
+        p {
+            margin: 0 0 14px;
+        }
+
+        ul,
+        ol {
+            margin: 8px 0 0;
+            padding-left: 22px;
+        }
+
+        a {
+            color: #0969da;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 24px;
+        }
+
+        @media (max-width: 640px) {
+            main {
+                padding: 24px 0;
+            }
+
+            article {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <article>
+            <h1>Redact Kit Support</h1>
+            <p>Redact Kit is a local-first image redaction and metadata cleaning app for macOS and iOS.</p>
+
+            <h2>How to Redact an Image</h2>
+            <ol>
+                <li>Open an image from Files or Photos.</li>
+                <li>Drag over sensitive areas to create solid redaction boxes.</li>
+                <li>Choose PNG or JPEG export.</li>
+                <li>Save or share the cleaned image.</li>
+            </ol>
+
+            <h2>How to Remove Metadata</h2>
+            <ol>
+                <li>Switch to Metadata mode.</li>
+                <li>Choose a PNG or JPEG image, multiple images, or a folder on desktop.</li>
+                <li>Start cleaning.</li>
+                <li>Use the cleaned copies created by the app.</li>
+            </ol>
+
+            <h2>Privacy</h2>
+            <p>Redact Kit processes images locally on your device. It does not require an account and does not upload your files to a server.</p>
+            <p>Read the <a href="/redact-kit/privacy/">Privacy Policy</a>.</p>
+
+            <h2>Contact</h2>
+            <p>For support questions, contact the developer through <a href="https://github.com/ziyan-c" target="_blank" rel="noopener">github.com/ziyan-c</a>.</p>
+
+            <a class="back" href="/">Back to ziyan-c</a>
+        </article>
+    </main>
+</body>
+</html>
